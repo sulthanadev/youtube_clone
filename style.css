@@ -1,0 +1,239 @@
+/* Reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 55px;
+  padding: 0 15px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+}
+
+/* Left */
+.nav-left {
+  display: flex;
+  align-items: center;
+}
+
+.three-line {
+  width: 25px;
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+.youtubeimg {
+  height: 25px;
+}
+
+/* Middle */
+.nav-middle {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  max-width: 500px;
+  margin: 0 20px;
+}
+
+.nav-middle input {
+  flex: 1;
+  height: 35px;
+  padding-left: 10px;
+  border: 1px solid #ccc;
+  border-radius: 2px;
+}
+
+/* Search button */
+.search-button {
+  position: relative;
+  border: 1px solid #ccc;
+  height: 35px;
+  width: 60px;
+  cursor: pointer;
+}
+
+.search-button img {
+  width: 20px;
+}
+
+/* ================= ICONS ================= */
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+
+.icon-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  cursor: pointer;
+}
+
+.icon {
+  height: 25px;
+}
+
+.profile {
+  height: 32px;
+  border-radius: 50%;
+}
+
+/* Tooltip */
+.tooltip {
+  position: absolute;
+  top: 40px;
+  background: gray;
+  color: white;
+  font-size: 12px;
+  padding: 5px 8px;
+  border-radius: 4px;
+  opacity: 0;
+  white-space: nowrap;
+  pointer-events: none;
+  transition: 0.3s;
+}
+
+.icon-container:hover .tooltip,
+.search-button:hover .tooltip {
+  opacity: 1;
+}
+
+/* Notification badge */
+.notification-count {
+  position: absolute;
+  top: -5px;
+  right: -8px;
+  background: red;
+  color: white;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar {
+  position: fixed;
+  top: 55px;
+  left: 0;
+  width: 80px;
+  bottom: 0;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sidebar-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px 0;
+  text-decoration: none;
+  color: black;
+  width: 100%;
+}
+
+.sidebar-item img {
+  width: 25px;
+}
+
+.sidebar-item span {
+  font-size: 10px;
+  margin-top: 5px;
+}
+
+.sidebar-item:hover {
+  background-color: #eee;
+}
+
+/* ================= VIDEO GRID ================= */
+.video-grid {
+  margin-top: 70px;
+  margin-left: 100px;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* Video Card */
+.video-card {
+  position: relative;
+}
+
+.thumbnail {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* Time */
+.video-time {
+  position: absolute;
+  bottom: 90px;
+  right: 8px;
+  background: black;
+  color: white;
+  font-size: 12px;
+  padding: 2px 5px;
+  border-radius: 4px;
+}
+
+/* Info */
+.video-info {
+  display: flex;
+  margin-top: 8px;
+}
+
+.channel-img {
+  width: 36px;
+  height: 35px;
+  border-radius: 50%;
+}
+
+.video-text {
+  margin-left: 10px;
+}
+
+.title {
+  font-weight: bold;
+  font-size: 14px;
+  margin: 0;
+}
+
+.channel,
+.views {
+  font-size: 13px;
+  color: gray;
+  margin: 2px 0;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1000px) {
+  .video-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .video-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    display: none;
+  }
+}
